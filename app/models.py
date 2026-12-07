@@ -3,7 +3,7 @@ from sqlalchemy.orm import Mapped, mapped_column
 
 from app.database import Base
 
-class item(Base):
+class Item(Base):
 
     __tablename__ = "items"
     
