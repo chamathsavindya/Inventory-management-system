@@ -6,7 +6,7 @@ from fastapi.responses import FileResponse
 
 from app.routes import router
 from app.database import Base, engine
-from app import data
+
 
 Base.metadata.create_all(bind=engine)
 
